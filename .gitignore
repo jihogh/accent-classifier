@@ -1,5 +1,6 @@
 data/
 checkpoints/
+.codex
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
